@@ -12,16 +12,23 @@
     "https://www.instagram.com/p/C_iqaakz_WX/",
     "https://www.instagram.com/p/C_7XyTNMrFH/"
   ],
-  "productionCompany": {
-    "@type": "Organization",
-    "name": "Jettana Pictures"
-  },
   "publisher": {
     "@type": "Organization",
     "name": "Smallroom",
     "alternateName": "Smallroom Bangkok Pop Music Label"
   },
-  "byArtist": {"@type": "MusicGroup", "name": "Polycat"},
+  "byArtist": {
+    "@type": "MusicGroup",
+    "name": "Polycat",
+    "sameAs": [
+      "https://www.instagram.com/polycatband/",
+      "https://www.facebook.com/polycatband/"
+    ]
+  },
+  "productionCompany": {
+    "@type": "Organization",
+    "name": "Jettana Pictures"
+  },
   "actor": [
     {"@type": "Person", "name": "Joseph Angelo"},
     {"@type": "Person", "name": "Helen Gon"},
