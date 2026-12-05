@@ -2,16 +2,25 @@
   "@context": "https://schema.org",
   "@type": "MusicVideoObject",
   "name": [
-  {"@language": "th", "@value": "ข้อความรูปยิ้ม"},
-  {"@language": "en", "@value": "Smiley Message"}
-],
-"alternateName": {"@language": "en", "@value": "Smile Text"},
+    {"@language": "th", "@value": "ข้อความรูปยิ้ม"},
+    {"@language": "en", "@value": "Smiley Message"}
+  ],
+  "alternateName": {"@language": "en", "@value": "Smile Text"},
   "url": "https://www.youtube.com/watch?v=lBhIgPGCgbI",
   "sameAs": [
     "https://www.youtube.com/watch?v=lBhIgPGCgbI",
     "https://www.instagram.com/p/C_iqaakz_WX/",
     "https://www.instagram.com/p/C_7XyTNMrFH/"
   ],
+  "productionCompany": {
+    "@type": "Organization",
+    "name": "Jettana Pictures"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Smallroom",
+    "alternateName": "Smallroom Bangkok Pop Music Label"
+  },
   "byArtist": {"@type": "MusicGroup", "name": "Polycat"},
   "actor": [
     {"@type": "Person", "name": "Joseph Angelo"},
