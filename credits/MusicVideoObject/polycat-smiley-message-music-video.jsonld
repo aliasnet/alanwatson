@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "MusicVideoObject",
+  "name": [
+  {"@language": "th", "@value": "ข้อความรูปยิ้ม"},
+  {"@language": "en", "@value": "Smiley Message"}
+],
+"alternateName": {"@language": "en", "@value": "Smile Text"},
+  "url": "https://www.youtube.com/watch?v=lBhIgPGCgbI",
+  "sameAs": [
+    "https://www.youtube.com/watch?v=lBhIgPGCgbI",
+    "https://www.instagram.com/p/C_iqaakz_WX/",
+    "https://www.instagram.com/p/C_7XyTNMrFH/"
+  ],
+  "byArtist": {"@type": "MusicGroup", "name": "Polycat"},
+  "actor": [
+    {"@type": "Person", "name": "Joseph Angelo"},
+    {"@type": "Person", "name": "Helen Gon"},
+    {"@type": "Person", "name": "Chaudhry Iftikhar Nabi"},
+    {"@type": "Person", "name": "Nahuel Albino"}
+  ],
+  "director": {"@type": "Person", "name": "Jirat Sompakdee"},
+  "producer": {"@type": "Person", "name": "Kaekae Sukkasem"},
+  "contributor": [
+    {"@type": "Role", "roleName": "Director of Photography", "contributor": {"@type": "Person", "name": "Jittakorn Asawabhumi"}},
+    {"@type": "Role", "roleName": "Assistant Director", "contributor": {"@type": "Person", "name": "Chutimon Wongkiatkong"}},
+    {"@type": "Role", "roleName": "Production Manager", "contributor": {"@type": "Person", "name": "Sasikarn Supchuensuk"}},
+    {"@type": "Role", "roleName": "Art Department", "contributor": {"@type": "Organization", "name": "Us and Friends"}},
+    {"@type": "Role", "roleName": "Art Director", "contributor": {"@type": "Person", "name": "Maytee Srisawat"}},
+    {"@type": "Role", "roleName": "Art Crew", "contributor": [
+      {"@type": "Person", "name": "Wanchalerm Sitthisak"},
+      {"@type": "Person", "name": "Narongsak Pawaputanon"},
+      {"@type": "Person", "name": "Arrt Punosoth"},
+      {"@type": "Person", "name": "Ronnachai Sinkhaprasert"},
+      {"@type": "Person", "name": "Piyapol Suithiprapa"}
+    ]},
+    {"@type": "Role", "roleName": "Casting", "contributor": {"@type": "Person", "name": "Kaekae Sukkasem"}},
+    {"@type": "Role", "roleName": "Casting On Set", "contributor": {"@type": "Person", "name": "Alanwatson Agatha"}},
+    {"@type": "Role", "roleName": "Stylist", "contributor": {"@type": "Person", "name": "Pornchanok Dibdee"}},
+    {"@type": "Role", "roleName": "Assistant Stylist", "contributor": [
+      {"@type": "Person", "name": "Plaikamol Sureeratyawong"},
+      {"@type": "Person", "name": "Chanidapha Swatdirurk"}
+    ]},
+    {"@type": "Role", "roleName": "Make Up & Hair Style", "contributor": {"@type": "Organization", "name": "mameaw.everyday"}},
+    {"@type": "Role", "roleName": "Assistant Make Up & Hair Style", "contributor": {"@type": "Organization", "name": "Perina Beauty"}},
+    {"@type": "Role", "roleName": "Location Manager", "contributor": {"@type": "Organization", "name": "Judy Location"}},
+    {"@type": "Role", "roleName": "Assistant Location", "contributor": {"@type": "Organization", "name": "Ake Location"}},
+    {"@type": "Role", "roleName": "Beverage", "contributor": {"@type": "Organization", "name": "Mae Ueay"}},
+    {"@type": "Role", "roleName": "Focus Puller", "contributor": {"@type": "Person", "name": "Titiwat Pethirunpong"}},
+    {"@type": "Role", "roleName": "DIT", "contributor": {"@type": "Person", "name": "Chettha Changyim"}},
+    {"@type": "Role", "roleName": "Assistant Camera", "contributor": {"@type": "Person", "name": "Pongphat Puchangdang"}},
+    {"@type": "Role", "roleName": "VDO Man", "contributor": {"@type": "Person", "name": "Natthapong Aresawat"}},
+    {"@type": "Role", "roleName": "Camera Equipment", "contributor": {"@type": "Organization", "name": "Foongbinlek Film Service Co.,Ltd"}},
+    {"@type": "Role", "roleName": "Lighting Equipment", "contributor": {"@type": "Organization", "name": "B.K.S FILM CO.,LTD."}},
+    {"@type": "Role", "roleName": "Editor", "contributor": {"@type": "Person", "name": "Piya Charoenwitti"}},
+    {"@type": "Role", "roleName": "Assistant Editor", "contributor": {"@type": "Person", "name": "Yodchanok Chotthanaphaisan"}},
+    {"@type": "Role", "roleName": "Colorist", "contributor": {"@type": "Person", "name": "PHAPTIDTA"}},
+    {"@type": "Role", "roleName": "Special Thanks", "contributor": {"@type": "Person", "name": "Khanapong Pumarin"}}
+  ]
+}
