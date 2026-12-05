@@ -1,0 +1,102 @@
+{
+  "@context": "https://schema.org",
+  "@type": "MusicVideoObject",
+  "inLanguage": "th",
+  "name": [
+    {"@language": "th", "@value": "โอ้เจ้าดอกไม้"},
+    {"@language": "th-Latn", "@value": "O Chao Dokmai"}
+  ],
+  "url": "https://www.youtube.com/watch?v=dAUPswW7N3U",
+  "sameAs": [
+    "https://www.youtube.com/watch?v=dAUPswW7N3U",
+    "https://www.instagram.com/p/DC56WlbTZo3/"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "19",
+    "alternateName": ["19.Official", "19 Lab", "19Lab"],
+    "parentOrganization": {"@type": "Organization", "name": "GMM Music"},
+    "sameAs": [
+      "https://www.instagram.com/19lab.official/",
+      "https://x.com/19Lab_Official",
+      "https://www.facebook.com/19Lab.official",
+      "https://www.tiktok.com/@19.0fficial"
+    ]
+  },
+  "byArtist": {
+    "@type": "Person",
+    "name": "Gollky Gavisara",
+    "alternateName": "กอกี้ กวิสรา",
+    "sameAs": [
+      "https://www.instagram.com/gollky",
+      "https://www.tiktok.com/@gollky"
+    ]
+  },
+  "productionCompany": {
+    "@type": "Organization",
+    "name": "Jettana Pictures",
+    "url": "https://jettanapictures.com/"
+  },
+  "actor": [
+    {"@type": "Person", "name": "Melinya Pornsinchawanan"},
+    {"@type": "Person", "name": "Worawan Aemsang"},
+    {"@type": "Person", "name": "Praepilai Rompho"},
+    {"@type": "Person", "name": "Siripanya Jantila"},
+    {"@type": "Person", "name": "Ploynarin Thitiwannawat"},
+    {"@type": "Person", "name": "Marut Charoensub"},
+    {"@type": "Person", "name": "Sujaree Boonya"},
+    {"@type": "Person", "name": "Apisara Charoenying"},
+    {"@type": "Person", "name": "Sirapat Weerawat"},
+    {"@type": "Person", "name": "Chanyanich Boonchai"},
+    {"@type": "Person", "name": "Pattarawadee Limsueb"},
+    {"@type": "Person", "name": "Panat Khajonsombat"},
+    {"@type": "Person", "name": "Pornprasert Sae-chua"},
+    {"@type": "Person", "name": "Apiwat Phonoi"},
+    {"@type": "Person", "name": "Wichanchai Srilachai"}
+  ],
+  "director": {"@type": "Person", "name": "Itsarin Worarat"},
+  "producer": {"@type": "Person", "name": "Sasikarn Supchuensuk"},
+  "editor": {"@type": "Person", "name": "Itsarin Worarat"},
+  "contributor": [
+    {"@type": "Role", "roleName": "Assistant Director", "contributor": {"@type": "Person", "name": "Aomsin Sitanan J."}},
+    {"@type": "Role", "roleName": "Production Assistant", "contributor": {"@type": "Person", "name": "Kanyanat Boonsri"}},
+    {"@type": "Role", "roleName": "Director of Photography", "contributor": {"@type": "Person", "name": "Jittakorn Asawabhumi"}},
+    {"@type": "Role", "roleName": "Focus Puller", "contributor": {"@type": "Person", "name": "Titiwat Pethirunpong"}},
+    {"@type": "Role", "roleName": "Runner", "contributor": {"@type": "Person", "name": "Nakarin Saetan"}},
+    {"@type": "Role", "roleName": "VDO Man", "contributor": {"@type": "Person", "name": "Sittipan Suwannason"}},
+    {"@type": "Role", "roleName": "DIT", "contributor": {"@type": "Person", "name": "Veerayut Audomvittayakrai"}},
+    {"@type": "Role", "roleName": "Camera Equipment", "contributor": {"@type": "Organization", "name": "Foongbinlek Film Service Co.,Ltd"}},
+    {"@type": "Role", "roleName": "Gaffer", "contributor": {"@type": "Person", "name": "Dawnil Laosena"}},
+    {"@type": "Role", "roleName": "Electrician", "contributor": [
+      {"@type": "Person", "name": "Chanon noopi"},
+      {"@type": "Person", "name": "Thirawut Fangsanthia"},
+      {"@type": "Person", "name": "Virat Wongsom"}
+    ]},
+    {"@type": "Role", "roleName": "Lighting & Grip Equipment", "contributor": {"@type": "Organization", "name": "B.K.S FILM CO.,LTD."}},
+    {"@type": "Role", "roleName": "Art Department", "contributor": {"@type": "Organization", "name": "PERD CHAK DIAO"}},
+    {"@type": "Role", "roleName": "Art Director", "contributor": {"@type": "Person", "name": "THANA"}},
+    {"@type": "Role", "roleName": "Assistant Art Director", "contributor": {"@type": "Person", "name": "TADUM"}},
+    {"@type": "Role", "roleName": "Graphic", "contributor": {"@type": "Person", "name": "NADEAR"}},
+    {"@type": "Role", "roleName": "Prop Master", "contributor": {"@type": "Person", "name": "Rawinnnipa Klomkliao"}},
+    {"@type": "Role", "roleName": "Art Crew", "contributor": [
+      {"@type": "Person", "name": "13OO"},
+      {"@type": "Person", "name": "Yananthon Chanchird"},
+      {"@type": "Person", "name": "Kornkanok srinanthakul"}
+    ]},
+    {"@type": "Role", "roleName": "Stylist", "contributor": {"@type": "Person", "name": "FiFa Millinium"}},
+    {"@type": "Role", "roleName": "Assistant Stylist", "contributor": {"@type": "Person", "name": "Vi Wichai"}},
+    {"@type": "Role", "roleName": "Make up & Hair Style", "contributor": {"@type": "Organization", "name": "makeupbypvchay"}},
+    {"@type": "Role", "roleName": "Casting", "contributor": {"@type": "Person", "name": "Alanwatson Agatha"}},
+    {"@type": "Role", "roleName": "Trainee", "contributor": [
+      {"@type": "Person", "name": "Phatsapon Pooubol"},
+      {"@type": "Person", "name": "Pittayatorn Kaewthong"},
+      {"@type": "Person", "name": "Sippawit Ainto"},
+      {"@type": "Person", "name": "Nichapa Thongkham"}
+    ]},
+    {"@type": "Role", "roleName": "Beverage", "contributor": [
+      {"@type": "Person", "name": "Supinda Sukswang"},
+      {"@type": "Person", "name": "Phonlanach Phomngam"}
+    ]},
+    {"@type": "Role", "roleName": "Colorist", "contributor": {"@type": "Person", "name": "Jirat Jonggirattikarn"}}
+  ]
+}
